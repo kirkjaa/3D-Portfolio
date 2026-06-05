@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My 3D Portfolio</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- The 3D scene is drawn onto this canvas by Three.js. -->
+    <canvas id="scene"></canvas>
+
+    <!-- Heads-up display: lives ON TOP of the canvas as normal HTML. -->
+    <div id="hud">
+      <div id="zone-name">Lobby</div>
+      <button id="daynight-btn" title="Toggle day / night">🌙 Night</button>
+    </div>
+
+    <!-- Floating "press to interact" hint that follows the nearest object. -->
+    <div id="hint" class="hidden">Press <kbd>E</kbd> or click</div>
+
+    <!-- Popup that shows portfolio content when you interact with an object. -->
+    <div id="popup-overlay" class="hidden">
+      <div id="popup-card">
+        <button id="popup-close" aria-label="Close">✕</button>
+        <h2 id="popup-title"></h2>
+        <div id="popup-body"></div>
+      </div>
+    </div>
+
+    <!-- Start screen / controls. Hidden once the player clicks "Enter". -->
+    <div id="start-overlay">
+      <div id="start-card">
+        <h1>🏠 My 3D Portfolio</h1>
+        <p>A little walkable house. Explore three rooms and click the glowing objects to learn about me.</p>
+        <ul class="controls">
+          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrows — move</li>
+          <li><kbd>E</kbd> or <span>click</span> — interact with nearby object</li>
+          <li><kbd>Esc</kbd> — close a popup</li>
+        </ul>
+        <button id="start-btn">Enter the house →</button>
+      </div>
+    </div>
+
+    <!-- type="module" lets us use import/export. Vite bundles it for us. -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

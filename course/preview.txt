@@ -1,0 +1,13 @@
+  ┌──────────────┬──────────────┬──────────────┐
+  │   💼 OFFICE   │  🎬 STUDIO   │  📚 LIBRARY   │
+  │              │              │              │
+  │  [desk]      │  [computer]  │   [shelf]║   │
+  │  about me    │  projects    │   books      │
+  │              │              │              │
+  │       ▢ ─── doorway ─── ▢ ─── doorway ─    │   (top-down view)
+  │              │              │              │
+  │  [frame]     │   [camera]   │  [mailbox]   │
+  │  experience  │   youtube    │   contact    │
+  │              │      🟣 you  │              │
+  └──────────────┴──────────────┴──────────────┘
+   purple rug      teal rug       terracotta rug
